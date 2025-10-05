@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Hello World API — Frontend Only</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Frontend-only “/api/hello-world”</h1>
+    <p>Acest demo expune un endpoint <code>/api/hello-world</code> folosind <strong>Service Worker</strong>, fără backend.</p>
+
+    <div class="card">
+      <button id="btn-call">GET /api/hello-world</button>
+      <pre id="output" aria-live="polite"></pre>
+    </div>
+
+    <div class="howto">
+      <h2>Instrucțiuni de rulare</h2>
+      <ol>
+        <li>Pornește un server static în acest folder (ex. <code>python -m http.server 5173</code>).</li>
+        <li>Deschide <a href="http://localhost:5173" target="_blank" rel="noreferrer">http://localhost:5173</a>.</li>
+        <li>Apasă butonul sau accesează direct <a href="/api/hello-world" target="_blank" rel="noreferrer">/api/hello-world</a>.</li>
+      </ol>
+      <p class="note">Notă: Service Worker funcționează pe <code>http(s)</code> sau <code>localhost</code>, nu pe <code>file://</code>.</p>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
